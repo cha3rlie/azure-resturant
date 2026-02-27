@@ -1,4 +1,4 @@
-    // Menu Data
+ // Menu Data
         const menuData = {
             starters: [
                 { name: "Burrata & Heirloom", desc: "Local burrata, heritage tomatoes, basil oil, aged balsamic", price: "$18", image: "https://images.unsplash.com/photo-1529312266912-b33cf6227e24?auto=format&fit=crop&w=400&q=80" },
